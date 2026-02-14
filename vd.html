@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Akash ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            color: #4a0e0e;
+        }
+
+        /* Animated Floating Hearts Background */
+        .heart-bg {
+            position: absolute;
+            bottom: -10%;
+            color: rgba(255, 77, 109, 0.3);
+            font-size: 20px;
+            user-select: none;
+            z-index: 1;
+            animation: floatUp 8s linear infinite;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+        }
+
+        .card {
+            position: relative;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(255, 77, 109, 0.2);
+            text-align: center;
+            width: 90%;
+            max-width: 450px;
+            animation: softAppear 1.2s ease-out;
+        }
+
+        @keyframes softAppear {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1, h2 { font-family: 'Dancing Script', cursive; color: #c9184a; }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.8);
+            text-align: center;
+            font-size: 1rem;
+            outline: none;
+            transition: 0.4s;
+            border: 1px solid transparent;
+        }
+        input:focus { border: 1px solid #ff4d6d; background: white; }
+
+        .btn {
+            padding: 12px 28px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin: 10px;
+        }
+        .btn-yes { background: #ff4d6d; color: white; box-shadow: 0 4px 15px rgba(255, 77, 109, 0.3); }
+        .btn-no { background: #adb5bd; color: white; }
+
+        #letter-content {
+            display: none;
+            text-align: left;
+            max-height: 400px;
+            overflow-y: auto;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 15px;
+            line-height: 1.8;
+            font-size: 0.95rem;
+            margin-top: 15px;
+        }
+
+        .sorry-msg {
+            display: none;
+            background: #fff0f3;
+            color: #c9184a;
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 20px;
+            font-weight: 600;
+            border-left: 4px solid #ff4d6d;
+            animation: fadeIn 1s ease;
+        }
+
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <div id="login-box" class="card">
+        <h1>Valentine Love ❤️</h1>
+        <input type="text" id="name1" placeholder="enter the name of your jan">
+        <input type="text" id="name2" placeholder="enter your name">
+        <br>
+        <button class="btn btn-yes" onclick="checkAccess()">Unfold Memories</button>
+        <p id="err" style="color:red; font-size:12px; display:none;">Sirf 'hitna' aur 'akash' hi andar ja sakte hain! 🥺</p>
+    </div>
+
+    <div id="question-box" class="card hidden">
+        <h2>Suno Akash, kuch kehna hai... 🥺</h2>
+        <div id="btns">
+            <button id="mainYes" class="btn btn-yes" onclick="openLetter()">Haan Sunao!</button>
+            <button id="mainNo" class="btn btn-no" onclick="increaseYes()">Nahi sunna</button>
+        </div>
+    </div>
+
+    <div id="letter-box" class="card hidden">
+        <h2>My Heart For You 💌</h2>
+        <div id="letter-content">
+            Mere pyaare Akash,<br><br>
+            Main janti hoon ki main thodi ziddi hoon, lekin mera dil sirf tumhare liye dhadakta hai.<br>
+            Tumse milne ke baad meri life ek dum badal gayi hai.<br>
+            Tum meri life ke wo sukoon ho jise main kabhi khona nahi chahti.<br>
+            Tumhari smile, tumhari baatein, aur tumhara mujhe handle karne ka tarika... sab perfect hai.<br>
+            Main janti hoon ki pichle kuch dino mein maine tumhe bohot pareshan kiya hai.<br>
+            Main bina soche samajhe bol deti hoon, par mera irada tumhe hurt karna nahi hota.<br>
+            Tum mere sirf boyfriend nahi, mere best friend ho jisse main sab kuch share kar sakti hoon.<br>
+            Life mein kitni bhi problems aayein, bas tumhara saath chahiye.<br>
+            Tumhare bina mera din shuru nahi hota aur raat ko tumhari baaton ke bina neend nahi aati.<br>
+            Akash, tum jaisa caring insaan milna naseeb ki baat hai.<br>
+            Thank you hamesha mera saath dene ke liye aur mujhe itna pyaar dene ke liye.<br>
+            I promise main apni galtiyo ko sudharne ki puri koshish karungi.<br>
+            Hamari ye pyaari si bonding hamesha aise hi bani rahe.<br>
+            Tum meri duniya ho, mera sab kuch ho.<br>
+            Happy Valentine's Day to the most handsome and loving boy!<br>
+            I love you more than words can ever describe.<br>
+            Bas hamesha aise hi mere saath rehna.<br>
+            Main tumhe kabhi udaas nahi dekhna chahti.<br>
+            You are the best thing that ever happened to me.<br>
+            Hamesha tumhari, Hitna. ❤️<br><br>
+            <button class="btn btn-yes" style="width:100%" onclick="showSorry()">Ek aakhri baat...</button>
+        </div>
+
+        <div id="sorry-note" class="sorry-msg">
+            "I am really, really sorry for my mistakes, Akash! 🥺 Please mujhe maaf kar do, main tumhare bina nahi reh sakti. I promise main tumhe kabhi dukh nahi dungi. I Love You! ❤️"
+        </div>
+    </div>
+
+    <script>
+        let scaleVal = 1;
+
+        // Background Hearts
+        function createHeart() {
+            const h = document.createElement('div');
+            h.classList.add('heart-bg');
+            h.innerHTML = '❤️';
+            h.style.left = Math.random() * 100 + "vw";
+            h.style.animationDuration = (Math.random() * 3 + 5) + "s";
+            document.body.appendChild(h);
+            setTimeout(() => h.remove(), 8000);
+        }
+        setInterval(createHeart, 500);
+
+        // Logic
+        function checkAccess() {
+            const n1 = document.getElementById('name1').value.toLowerCase().trim();
+            const n2 = document.getElementById('name2').value.toLowerCase().trim();
+            if(n1 === "hitna" && n2 === "akash") {
+                document.getElementById('login-box').classList.add('hidden');
+                document.getElementById('question-box').classList.remove('hidden');
+            } else {
+                document.getElementById('err').style.display = 'block';
+            }
+        }
+
+        function increaseYes() {
+            scaleVal += 0.5;
+            document.getElementById('mainYes').style.transform = `scale(${scaleVal})`;
+        }
+
+        function openLetter() {
+            document.getElementById('question-box').classList.add('hidden');
+            document.getElementById('letter-box').classList.remove('hidden');
+            document.getElementById('letter-content').style.display = 'block';
+        }
+
+        function showSorry() {
+            const note = document.getElementById('sorry-note');
+            note.style.display = 'block';
+            document.getElementById('letter-content').scrollTo({ top: 1000, behavior: 'smooth' });
+        }
+    </script>
+</body>
+  </html>
+  
